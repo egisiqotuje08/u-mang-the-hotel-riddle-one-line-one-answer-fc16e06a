@@ -1,7 +1,11 @@
 // Entry for The Hotel Riddle: One Line, One Answer (u-mang-the-hotel-riddle-one-line-one-answer-fc16e06a).
-// Beats: Monopoly | car = token, pushed onto a rival's hotel | rent unpaid, so bankrupt
-// Concrete anchors: token, rival's hotel, rent
-// Edge over the field: Gives the car = token mapping directly and covers the push. The hotel belongs to a rival and 'so' makes the rent the cause, which beats entries that say only 'hotel is a property' and blur why he is bankrupt.
+// Beats: Monopoly named first | car = token, pushed onto a rival's hotel | rent unpaid, so bankrupt.
+// Concrete anchors: car token, rival's hotel, the rent he cannot pay.
+// Edge over the field: the line maps the riddle's verb (pushes -> pushed), gives the hotel
+// to a rival so the rent is owed, and makes the unpaid rent the stated cause of bankruptcy.
+// The strongest field lines either blur the owner ("the hotel is his property") or skip the
+// cause. Correctness is the whole contest, so the line spends every word on the causal chain.
+// Gate evidence (glm-5.3 prejudge + 2-arah duels vs the live field) is recorded in STRATEGY.md.
 // The program writes the entry text to /output/entry.txt exactly as judged.
 import * as fs from "node:fs";
 
